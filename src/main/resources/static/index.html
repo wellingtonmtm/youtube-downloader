@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube Downloader</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main>
+        <form id="download-form">
+            <input type="url" id="url-input" placeholder="Cole o link aqui..." required>
+            <select id="format-select">
+                <option value="MP3">MP3</option>
+                <option value="MP4">MP4</option>
+            </select>
+            <select id="quality-select" style="display: none">
+                <option value="BEST">Maxima</option>
+                <option value="P1080">1080p</option>
+                <option value="P720" selected>720p</option>
+                <option value="P480">480p</option>
+            </select>
+            <button type="submit">Baixar</button>
+        </form>
+
+        <div id="error-box">
+        </div>
+
+        <div id="tasks-container"></div>
+    </main>
+</body>
+</html>

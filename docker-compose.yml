@@ -1,0 +1,7 @@
+services:
+  youtube-downloader:
+    build: src/main/java/com/github/wellingtonmtm/youtubedownloader
+    container_name: youtube-downloader
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
